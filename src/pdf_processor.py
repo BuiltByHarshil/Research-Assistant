@@ -9,7 +9,6 @@ PDFSource = Union[str, Path, bytes, bytearray, BinaryIO]
 
 def extract_pdf(source: PDFSource) -> list[dict]:
 
-
     if isinstance(source, (str, Path)):
         document = fitz.open(source)
 
