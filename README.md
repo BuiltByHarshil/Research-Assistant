@@ -188,11 +188,6 @@ Models are downloaded separately and are not included in the Git repository.
 - More advanced multi-document reasoning.
 - Research insights and interactive visualizations.
 - Evaluation of retrieval quality and answer accuracy.
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
 ---
 
 **Author:** [BuiltByHarshil](https://github.com/BuiltByHarshil)
