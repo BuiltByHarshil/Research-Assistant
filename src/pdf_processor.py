@@ -8,15 +8,7 @@ PDFSource = Union[str, Path, bytes, bytearray, BinaryIO]
 
 
 def extract_pdf(source: PDFSource) -> list[dict]:
-    """
-    Extract text from a PDF while preserving page numbers.
 
-    Args:
-        source: PDF file path, bytes, or a file-like object.
-
-    Returns:
-        A list of dictionaries containing page numbers and extracted text.
-    """
 
     if isinstance(source, (str, Path)):
         document = fitz.open(source)
